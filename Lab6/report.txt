@@ -1,0 +1,26 @@
+СТАТИСТИЧНИЙ ЗВІТ
+========================================
+Усього оцінок: 7
+
+Усі оцінки:
+Ivan         Math          85
+Maria        Math          92
+Ivan         Physics       78
+Maria        Physics       95
+Oleg         Math          65
+Oleg         Physics       70
+Katya        English       90
+
+Середній бал студентів:
+Ivan         81.50
+Maria        93.50
+Oleg         67.50
+Katya        90.00
+
+Найвищий середній бал: Maria (93.50)
+Найнижчий середній бал: Oleg (67.50)
+
+Середній бал за предметами:
+Math         80.67
+Physics      81.00
+English      90.00

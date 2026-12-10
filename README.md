@@ -22,8 +22,10 @@
 | 3 | Гра судоку | ✅  Виконано | [Lab3](https://github.com/Kostik565/Technology-stack_/tree/49e77693447fd6df5e98f99c3ee7ad41ca4645fe/Lab3) |
 | 4 | Гра морський бій | ✅ Виконано | [Lab4](https://github.com/Kostik565/Technology-stack_/tree/ba07d88a0195c679d5c7aa73b75e6c37abcc119b/Lab4) |
 | 5 | Консольна програма ExpenseTracker | ✅ Виконано | [Lab5](https://github.com/Kostik565/Technology-stack_/tree/e08cb15aaf8d619ca9abd4f0e7ebbfc76b9c434d/Lab5) |
-| 6 | Класи та успадкування | ⬜ Не розпочато | — |
-
+| 6 | Застосунок успішності студенті | ✅ Виконано | [Lab6](https://github.com/Kostik565/Technology-stack_/tree/b82b811713f51cd144229b23a26236aa2b68764d/Lab6) |
+| 7 | Система обробки інтернет магазину | ✅ Виконано | [Lab7](https://github.com/Kostik565/Technology-stack_/tree/b82b811713f51cd144229b23a26236aa2b68764d/Lab7) |
+| 8 | Система перевірки даних користувача | ✅ Виконано | [Lab8](https://github.com/Kostik565/Technology-stack_/tree/b82b811713f51cd144229b23a26236aa2b68764d/Lab8) |
+| 9 | Система обробки подій | ✅ Виконано | [Lab9](https://github.com/Kostik565/Technology-stack_/tree/b82b811713f51cd144229b23a26236aa2b68764d/Lab9) |
 **Позначення статусів:**
 
 - ⬜ Не розпочато
@@ -33,16 +35,4 @@
 
 
 
-## Структура репозиторію
-text
-ruby-course/
-├── README.md
-├── Lab1/
-│   └── task1.rb
-│   └── task2.rb
-│   └── task2.rb
-├── Lab2/
-│   └── main.rb
-├── Lab3/
-│   └── ...
-└── ...
+
